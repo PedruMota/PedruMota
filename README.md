@@ -1,28 +1,27 @@
-## 👋 Hello, I'm Pedro Mota.
-Currently deepening my expertise in Statistics and Machine Learning to solve problems through data-driven approaches.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Pedro Mota. Every outlier has a story." src="assets/header-light.svg" width="100%">
+</picture>
 
-## 📚 Current Focus
-**Statistical Learning**: Probability theory and inferential statistics
+**Statistician by training, curious as a hobby, professional problem solver as a result.**
 
-**Machine Learning**: Supervised/unsupervised learning, model evaluation, and optimization
+My work comes down to solving problems with data, using generative AI, machine learning and good old regression, when it does the job better.
 
-**Data Analysis**: Exploratory data analysis, data visualization, hypothesis testing, and experimental design
+Lately, I've been keeping up with how AI is evolving and building the human skills that make a solution authentic.
 
-**Practical Implementation**: Building end-to-end ML pipelines and deploying models
+## Questions I've chased
 
-## 🛠️ Technical Skills
-Programming & Tools
+| The question | Where it led |
+|---|---|
+| What is scikit-learn doing for me, and can I build it myself? | [Linear regression from scratch](https://github.com/PedruMota/linear-regression-from-scratch) with gradient descent |
+| Out of dozens of variables, which ones matter for rice yield? | [Feature selection with particle swarm optimization](https://github.com/PedruMota/pso-feature-selection), in R |
+| How does a raw CSV become something you can query? | [A star schema pipeline for crop yields](https://github.com/PedruMota/sql-analytics), in Python and SQL |
+| What does a year of habits say about a person? | [Habit tracker](https://github.com/PedruMota/habit-tracker), from Streamlit to React |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-
-
-<!-- [![PedruMota's GitHub stats](https://github-readme-stats.vercel.app/api?username=PedruMota&show_icons=true&theme=noctis_minimus)](https://github.com/PedruMota/github-readme-stats) -->
-<!-- ADICIONAR OUTRO CARD DPS ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=PedruMota&layout=compact) -->
-<!-- ADICIONAR ICONS através deste site https://devicon.dev/ -->
-<!-- ADICIONAR TAGS através deste site https://dev.to/envoy_/150-badges-for-github-pnk -->
+## Toolbox
 
 
+
+## Let's talk
+
+About data, AI and people: [LinkedIn](https://www.linkedin.com/in/pedro-mota-864084204/)
